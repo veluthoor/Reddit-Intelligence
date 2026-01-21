@@ -6,6 +6,7 @@ from sqlalchemy import select, desc, func
 from datetime import timedelta
 from typing import List
 import os
+import asyncio
 
 from app.database import get_db, engine
 from app.models import Base, User, ScrapeJob, ProductInsight, JobStatus
